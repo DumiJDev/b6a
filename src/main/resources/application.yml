@@ -1,0 +1,15 @@
+vaadin:
+  launch-browser: true
+spring:
+  application:
+    name: b6a
+  threads:
+    virtual:
+      enabled: true
+  docker:
+    compose:
+      enabled: false
+
+logging:
+  level:
+    web: debug
